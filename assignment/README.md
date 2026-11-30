@@ -22,6 +22,7 @@ This section contains all structured code solutions and resources for Web Develo
 | **JavaScript Assignment 1** | Core JavaScript — Variables, Data Types, Control Flow, Math & Logic (Q1–Q10) | [JavaScript Assignment 1](./JavaScript_Assignment1/) |
 | **JavaScript Assignment 2** | Operators, Scope, Strings, Math, Arrays & Conditionals (Q1–Q10) | [JavaScript Assignment 2](./JavaScript_Assignment2/) |
 | **JavaScript Assignment 3** | Type Coercion, Errors, Strict Mode, Hoisting & Debugging (Q1–Q10) | [JavaScript Assignment 3](./JavaScript_Assignment3/) |
+| **JavaScript Functions & Prototypes** | Callbacks, `this`, Prototypes, Inheritance, Closures & ES6 Classes (Q1–Q9) | [JavaScript Functions & Prototypes](./JavaScript_Functions_Prototypes/) |
 
 
 
